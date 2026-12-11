@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1528" />
+      <stop offset="100%" stop-color="#040812" />
+    </linearGradient>
+    <radialGradient id="waterGlow" cx="50%" cy="52%" r="52%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#040812" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)" />
+  <rect width="640" height="360" fill="url(#waterGlow)" />
+  <g stroke="#38bdf8" stroke-opacity="0.07">
+    <path d="M0 72H640M0 144H640M0 216H640M0 288H640" />
+    <path d="M128 0V360M256 0V360M384 0V360M512 0V360" />
+  </g>
+  <!-- Water basin & automated sensor schematic -->
+  <circle cx="320" cy="180" r="118" stroke="#38bdf8" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="6 6" />
+  <circle cx="320" cy="180" r="88" fill="#0a162d" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="2" />
+  <!-- Water waves -->
+  <path d="M242 188C262 174 282 202 302 188C322 174 342 202 362 188C376 178 388 184 398 188" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" />
+  <path d="M252 212C272 200 292 224 312 212C332 200 352 224 372 212" stroke="#60a5fa" stroke-opacity="0.65" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Droplet -->
+  <path d="M320 116C320 116 344 146 344 162C344 175.255 333.255 186 320 186C306.745 186 296 175.255 296 162C296 146 320 116 320 116Z" fill="#0ea5e9" fill-opacity="0.25" stroke="#38bdf8" stroke-width="2.5" />
+
+  <!-- Side telemetry badges -->
+  <rect x="64" y="88" width="124" height="58" rx="10" fill="#0d1930" stroke="#38bdf8" stroke-opacity="0.25" />
+  <text x="80" y="112" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">TURBIDITY</text>
+  <text x="80" y="133" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="16" font-weight="600">0.8 NTU</text>
+
+  <rect x="452" y="214" width="124" height="58" rx="10" fill="#0d1930" stroke="#38bdf8" stroke-opacity="0.25" />
+  <text x="468" y="238" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">AUTO-CYCLE</text>
+  <text x="468" y="259" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="15" font-weight="600">ACTIVE</text>
+</svg>

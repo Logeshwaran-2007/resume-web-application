@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1528" />
+      <stop offset="100%" stop-color="#040812" />
+    </linearGradient>
+    <radialGradient id="iotGlow" cx="35%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#040812" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)" />
+  <rect width="640" height="360" fill="url(#iotGlow)" />
+  <g stroke="#38bdf8" stroke-opacity="0.07">
+    <path d="M0 72H640M0 144H640M0 216H640M0 288H640" />
+    <path d="M128 0V360M256 0V360M384 0V360M512 0V360" />
+  </g>
+  <!-- Telemetry Dashboard Card -->
+  <rect x="76" y="54" width="488" height="252" rx="14" fill="#091224" stroke="#38bdf8" stroke-opacity="0.25" stroke-width="1.5" />
+  <!-- Top Metric Tiles -->
+  <rect x="102" y="80" width="136" height="70" rx="10" fill="#0f1d38" stroke="#38bdf8" stroke-opacity="0.22" />
+  <text x="118" y="104" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">TEMP</text>
+  <text x="118" y="132" fill="#f8fafc" font-family="JetBrains Mono, monospace" font-size="22" font-weight="600">26.4°C</text>
+
+  <rect x="252" y="80" width="136" height="70" rx="10" fill="#0f1d38" stroke="#38bdf8" stroke-opacity="0.22" />
+  <text x="268" y="104" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">HUMIDITY</text>
+  <text x="268" y="132" fill="#38bdf8" font-family="JetBrains Mono, monospace" font-size="22" font-weight="600">58%</text>
+
+  <rect x="402" y="80" width="136" height="70" rx="10" fill="#0f1d38" stroke="#38bdf8" stroke-opacity="0.22" />
+  <text x="418" y="104" fill="#94a3b8" font-family="JetBrains Mono, monospace" font-size="11">AIR INDEX</text>
+  <text x="418" y="132" fill="#34d399" font-family="JetBrains Mono, monospace" font-size="22" font-weight="600">34 AQI</text>
+
+  <!-- Live Waveform Graph -->
+  <rect x="102" y="168" width="436" height="114" rx="10" fill="#0d172c" stroke="#38bdf8" stroke-opacity="0.18" />
+  <path d="M122 248C152 248 164 208 196 208C228 208 242 238 274 238C306 238 320 192 356 192C392 192 406 226 440 226C474 226 490 202 518 202" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" />
+  <circle cx="356" cy="192" r="5" fill="#38bdf8" />
+  <circle cx="356" cy="192" r="11" stroke="#38bdf8" stroke-opacity="0.35" />
+</svg>
